@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-dark-primary: #8aebff;
+  --color-dark-primary-container: #22d3ee;
+  --color-dark-on-primary-container: #005763;
+  --color-dark-secondary: #9ddf2e;
+  --color-dark-tertiary: #ffd6a3;
+  --color-dark-error: #ffb4ab;
+  --color-dark-surface: #0d1322;
+  --color-dark-surface-dim: #080e1d;
+  --color-dark-surface-container-lowest: #080e1d;
+  --color-dark-surface-container-low: #151b2b;
+  --color-dark-surface-container: #191f2f;
+  --color-dark-surface-container-high: #242a3a;
+  --color-dark-on-surface: #dde2f8;
+  --color-dark-on-surface-variant: #bbc9cd;
+  --color-dark-outline-variant: #3c494c;
+
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-headline: 'Space Grotesk', sans-serif;
+  --font-body: 'Geist', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}

@@ -16,7 +16,7 @@ export default function MovePicker({ moves, disabled, onPlay }) {
             type="button"
             disabled={disabled}
             onClick={() => onPlay(move)}
-            className="flex h-full flex-col items-center justify-center gap-gutter-sm rounded-lg border border-dark-outline-variant bg-dark-surface-container p-gutter-lg text-center transition hover:border-dark-primary hover:shadow-[0_0_24px_-6px_rgba(34,211,238,0.35)] disabled:cursor-not-allowed disabled:opacity-40"
+            className="flex flex-col items-center justify-center gap-gutter-sm rounded-lg border border-dark-outline-variant bg-dark-surface-container p-gutter-lg text-center transition hover:border-dark-primary hover:shadow-[0_0_24px_-6px_rgba(34,211,238,0.35)] disabled:cursor-not-allowed disabled:opacity-40"
           >
             <span className="material-symbols-outlined text-3xl text-dark-primary">
               {moveIcon[move] || 'swords'}

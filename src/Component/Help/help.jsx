@@ -49,7 +49,7 @@ export default function Help({ moves, onClose }) {
   const [messages, setMessages] = useState([
     {
       role: 'bot',
-      text: 'Ask me about matchups — like which moves beat Osiris or how ties work.',
+      text: `Ask me about matchups — like what beats ${moves[0]} or how ties work.`,
     },
   ])
 
@@ -69,7 +69,7 @@ export default function Help({ moves, onClose }) {
   return (
     <dialog
       open
-      className="fixed inset-y-0 right-0 z-50 m-0 flex h-full max-h-none w-full max-w-sm flex-col border-l border-dark-outline-variant bg-dark-surface-container p-gutter-lg text-dark-on-surface"
+      className="fixed inset-y-0 right-0 left-auto z-50 m-0 flex h-full max-h-none w-full max-w-sm flex-col border-l border-dark-outline-variant bg-dark-surface-container p-gutter-lg text-dark-on-surface"
     >
       <header className="flex items-center justify-between gap-gutter-sm border-b border-dark-outline-variant pb-gutter-md">
         <div className="flex items-center gap-gutter-sm">
@@ -108,7 +108,7 @@ export default function Help({ moves, onClose }) {
         <input
           value={input}
           onChange={(event) => setInput(event.target.value)}
-          placeholder="Ask: What beats Osiris?"
+          placeholder={`Ask: What beats ${moves[0]}?`}
           className="flex-1 rounded-md border border-dark-outline-variant bg-dark-surface-container-lowest px-gutter-md py-2.5 text-sm outline-none focus:border-dark-primary"
         />
         <button

@@ -32,3 +32,10 @@
   --font-body: 'Geist', sans-serif;
   --font-mono: 'Space Mono', monospace;
 }
+
+html,
+body {
+  min-height: 100%;
+  background-color: var(--color-dark-surface);
+  color-scheme: dark;
+}
